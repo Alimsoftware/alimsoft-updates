@@ -1,17 +1,26 @@
 {
-  "versionCode": 1006011,
-  "versionName": "1.6.11-r1",
-  "package": "com.eamobile.sims3_row_qwf",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "package": "com.ea.thesims3",
   "minSdk": 21,
-  "apkUrl": "https://github.com/USER/REPO/releases/download/v1.0/meumod.apk",
-  "size": 80437961,
-  "sha256": "c5421b72219ed08230755fb907cb6cb74b33f948bc798dae46c87a4a62ec99d8",
+  "apkUrl": "https://github.com/Alimsoftware/alimsoft-updates/releases/download/ts3ce-v1.0/TheSims3_CE_arm64.apk",
+  "size": 108777114,
+  "sha256": "052dc055f63cf006ba9c76ab42c80b12e22d17073cf5cff80e7c05b38e55b7a3",
   "mandatory": false,
-  "minSupportedCode": 1006011,
-  "releaseDate": "2026-09-05",
+  "minSupportedCode": 1,
+  "releaseDate": "2026-12-23",
   "changelog": [
-    {"type": "fix", "text": "Corrigido o arquivo de idioma pt_BR"},
-{"type": "fix", "text": "Corrigido a proporção de tela"},
-    {"type": "feature", "text": "Adicionado sistema de atualizações"}
+    {
+      "type": "fix",
+      "text": "Corrigido o arquivo de idioma pt_BR"
+    },
+    {
+      "type": "fix",
+      "text": "Corrigido a proporção de tela"
+    },
+    {
+      "type": "feature",
+      "text": "Adicionado sistema de atualizações"
+    }
   ]
 }
